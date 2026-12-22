@@ -1,9 +1,5 @@
-.env
 .venv/
-venv/
-Models/
 __pycache__/
-*.py[cod]
 .pytest_cache/
-.cache/
-*.log
+.env
+.streamlit/secrets.toml

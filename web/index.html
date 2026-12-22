@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Competitive Analysis AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css"><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">◆</div><div><b>COMPETITIVE</b><strong>ANALYSIS AI</strong></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="navigation">
+      <button class="nav-item" data-page="upload"><span>⇧</span> Upload & Extract</button>
+      <button class="nav-item active" data-page="dashboard"><span>▥</span> Comparison Dashboard</button>
+      <button class="nav-item" data-page="details"><span>▤</span> Document Details</button>
+      <button class="nav-item" data-page="insights"><span>⌁</span> Insights & Analysis</button>
+      <button class="nav-item" data-page="review"><span>◇</span> Review & Exceptions <i id="nav-exception-count">0</i></button>
+      <button class="nav-item" data-page="export"><span>⇩</span> Export Report</button>
+    </nav>
+    <div class="sidebar-foot"><span class="status-dot"></span> DECISION SUPPORT ONLY<br><small>Not a binding quote or product approval</small></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div><div class="crumb">WORKSPACE / <span id="crumb-page">COMPARISON DASHBOARD</span></div><div class="mobile-brand">Competitive Analysis AI</div></div><div class="top-actions"><span class="top-chip">◷ <b>6-month policy</b></span><span class="top-chip">⌖ <b>Texas · TX</b></span><button class="icon-button" title="Notifications">♧</button><div class="avatar">CA</div></div></header>
+    <section id="page-content" class="page-content"></section>
+    <footer>COMPETITIVE ANALYSIS AI ASSISTANT <span>·</span> SYNTHETIC / AUTHORIZED DATA ONLY <span>·</span> HUMAN REVIEW REQUIRED FOR CONSEQUENTIAL DECISIONS</footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body></html>
